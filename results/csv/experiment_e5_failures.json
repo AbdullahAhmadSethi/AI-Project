@@ -1,0 +1,30 @@
+[
+  {
+    "case_type": "Greedy Immediate Trap",
+    "seed": 501,
+    "move_num": 1,
+    "greedy_move": [
+      6,
+      5,
+      6,
+      6
+    ],
+    "greedy_immediate": 60,
+    "greedy_waves": 3,
+    "expectimax_move": [
+      6,
+      2,
+      6,
+      3
+    ],
+    "expectimax_waves": 4,
+    "final_greedy_score": 750,
+    "final_expectimax_score": 990,
+    "explanation": "At move 1, Greedy took (6, 5, 6, 6) for immediate 60 pts (yielding 3 waves), while Expectimax selected (6, 2, 6, 3) which sacrificed immediate greed to preserve board connectivity, ultimately scoring 990 vs 750."
+  },
+  {
+    "case_type": "Low Mobility Horizon Boundary",
+    "seed": 9999,
+    "explanation": "When board mobility falls below 3 legal moves, look-ahead beam search has severely restricted branch options, causing expectimax to behave similarly to greedy."
+  }
+]
