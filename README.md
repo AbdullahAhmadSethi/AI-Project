@@ -1,7 +1,5 @@
-# Candy Crush AI — Look-Ahead Move Selection in a Match-3 Game
+# Candy Crush AI ( Look-Ahead Move Selection in a Match-3 Game )
 
-**Course:** CS272 — Artificial Intelligence  
-**Institution:** School of Electrical Engineering and Computer Science (SEECS), NUST  
 **Project Group (P10):** Unais Bin Faheem (542343), Abdullah Ahmad (541476), Abdul Moiz (541687)  
 **Instructor / Evaluator:** Department of Computing  
 
