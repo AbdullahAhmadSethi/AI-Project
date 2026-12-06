@@ -327,9 +327,9 @@ def build_parser() -> argparse.ArgumentParser:
 
     parser.add_argument(
         "--mode",
-        choices=["demo", "compare", "experiment"],
-        default="demo",
-        help="Execution mode: demo (single game), compare (paired multi-agent), experiment (E1-E5 formal evaluation)."
+        choices=["demo", "compare", "experiment", "gui"],
+        default="gui",
+        help="Execution mode: gui (interactive GUI application), demo (single game), compare (paired multi-agent), experiment (E1-E5 formal evaluation)."
     )
     parser.add_argument(
         "--agent",
@@ -400,10 +400,19 @@ def build_parser() -> argparse.ArgumentParser:
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] in ["demo", "compare", "experiment", "gui"]:
+        sys.argv.insert(1, "--mode")
+
     parser = build_parser()
     args = parser.parse_args()
 
-    if args.mode == "demo":
+    if args.mode == "gui":
+        import tkinter as tk
+        from gui import CandyCrushGUI
+        root = tk.Tk()
+        app = CandyCrushGUI(root)
+        root.mainloop()
+    elif args.mode == "demo":
         run_demo_mode(args)
     elif args.mode == "compare":
         run_compare_mode(args)
