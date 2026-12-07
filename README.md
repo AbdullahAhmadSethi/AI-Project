@@ -218,6 +218,29 @@ python -m unittest discover tests
 python main.py --help
 ```
 
+### Interactive Cosmic GUI Mode
+
+Launch the 60-FPS Graphical User Interface styled after the **P10 Technical Report** aesthetic, featuring hand-crafted vector planets, cosmic animations, button blinking lights, and live AI decision visualization:
+
+```bash
+# Launch GUI directly
+python gui.py
+
+# Or launch via main entry point (default mode)
+python main.py
+
+# On Windows: Double-click run_gui.bat
+```
+
+**GUI Features:**
+- **P10 Report Themes (Dark & Editorial Light):** Defaults to the cover-matched Obsidian Black, Matte Charcoal, Report Crimson Red, and Crisp White palette, with a one-click **`DOC THEME`** toggle to the interior-report light theme.
+- **Cosmic Planetary Pieces:** Renders 6 distinct layered vector planets (`Sol`, `Mars`, `Terra`, `Saturn`, `Neptune`, and `Jade`) with atmospheric halos, craters, continents, 3D tilted rings, rotating solar rays, and an orbiting moonlet.
+- **Interactive Touch & Swipe Feedback:** Touched cells transition to crimson-charcoal with a pulsing orbital reticle; supports both tap-to-swap and swipe/drag gestures.
+- **Button Blinking Light & Telemetry:** Every button click flashes with crisp white/crimson light pulses; live dashboard tracks Mobility $m(s)$, Potential Matches $p(s)$, and Heuristic Evaluation $H(s)$.
+- **Smooth 60 FPS Animations:** Cubic-eased swaps, illegal move shake, smooth gravity & refill drops, expanding match shockwaves, 4-point star particles, twinkling deep-space starfield, and cosmic combo callouts (`SOLAR FLARE!`, `NOVA CASCADE!`, `SUPERNOVA!`).
+- **Floating Victory & Game Over Overlays:** Reaching the target score launches an animated `SYSTEM ALIGNED — YOU WIN!` banner rising from the bottom of the screen to the top with star confetti; running out of moves displays the crimson `OUT OF MOVES — YOU LOST!` overlay.
+- **AI Look-Ahead Hint & Auto-Play:** Visualizes AI-recommended moves with pulsing trajectory arrows, decision explanations, and continuous auto-play with a speed slider.
+
 ### Demonstration Modes
 
 ```bash
